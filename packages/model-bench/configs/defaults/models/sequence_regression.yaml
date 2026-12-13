@@ -1,0 +1,9 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+train:
+  model:
+    family: window_seq
+    build_fn: build_model
+    input_key: X
+    target_key: y
+    output_dim: null
+    task_type: regression

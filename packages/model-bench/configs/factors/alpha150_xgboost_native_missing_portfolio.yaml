@@ -1,0 +1,13 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+# Sensitivity experiment: let XGBoost learn routing for missing Alpha150 values.
+
+extends:
+  - ./alpha150_xgboost_portfolio.yaml
+
+experiment:
+  name: alpha150_xgboost_native_missing_portfolio
+
+factor_combination:
+  missing_policy: native
+  composite_id: alpha150_xgboost_native_missing
+  composite_name: Alpha150XGBoostNativeMissing

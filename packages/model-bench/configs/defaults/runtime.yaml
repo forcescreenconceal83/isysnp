@@ -1,0 +1,12 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+extends:
+  - ../config.yaml
+
+runtime:
+  seed: 42
+  log_level: INFO
+  device: auto
+  stage: pipeline
+
+artifacts:
+  save_resolved_config: true
